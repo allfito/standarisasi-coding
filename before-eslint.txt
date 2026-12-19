@@ -1,0 +1,37 @@
+
+D:\Folder Utama\Dokumen\KOEEELIAHHH\SEMESTER_3\Standarisasi_Coding\Standarisasi_Coding\standarisasi-coding\src\ShoppingCart.js
+   7:10  warning  Method 'addItem' has a complexity of 7. Maximum allowed is 4  complexity
+  35:51  warning  No magic number: 100                                          no-magic-numbers
+  39:65  warning  No magic number: 100                                          no-magic-numbers
+
+D:\Folder Utama\Dokumen\KOEEELIAHHH\SEMESTER_3\Standarisasi_Coding\Standarisasi_Coding\standarisasi-coding\tests\ShoppingCart.test.js
+    3:26  warning  Arrow function has too many lines (103). Maximum allowed is 30  max-lines-per-function
+    7:26  warning  No magic number: 5000                                           no-magic-numbers
+   13:26  warning  No magic number: 5000                                           no-magic-numbers
+   13:32  warning  No magic number: 2                                              no-magic-numbers
+   19:35  warning  No magic number: 5000                                           no-magic-numbers
+   26:39  warning  No magic number: -100                                           no-magic-numbers
+   33:39  warning  No magic number: 5000                                           no-magic-numbers
+   33:45  warning  No magic number: 1.5                                            no-magic-numbers
+   41:26  warning  No magic number: 5000                                           no-magic-numbers
+   48:26  warning  No magic number: 5000                                           no-magic-numbers
+   60:26  warning  No magic number: 5000                                           no-magic-numbers
+   60:32  warning  No magic number: 2                                              no-magic-numbers
+   61:28  warning  No magic number: 3000                                           no-magic-numbers
+   61:34  warning  No magic number: 3                                              no-magic-numbers
+   62:39  warning  No magic number: 5                                              no-magic-numbers
+   73:26  warning  No magic number: 5000                                           no-magic-numbers
+   73:32  warning  No magic number: 2                                              no-magic-numbers
+   74:39  warning  No magic number: 10000                                          no-magic-numbers
+   79:26  warning  No magic number: 100000                                         no-magic-numbers
+   80:24  warning  No magic number: 10                                             no-magic-numbers
+   81:39  warning  No magic number: 90000                                          no-magic-numbers
+   92:37  warning  No magic number: 150                                            no-magic-numbers
+   99:26  warning  No magic number: 5000                                           no-magic-numbers
+  100:24  warning  No magic number: 10                                             no-magic-numbers
+
+D:\Folder Utama\Dokumen\KOEEELIAHHH\SEMESTER_3\Standarisasi_Coding\Standarisasi_Coding\standarisasi-coding\tests\User.test.js
+  3:18  warning  Arrow function has too many lines (36). Maximum allowed is 30  max-lines-per-function
+
+✖ 28 problems (0 errors, 28 warnings)
+

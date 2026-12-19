@@ -32,7 +32,9 @@ describe("User", () => {
       const user = new User("Fito", "fito@example.com");
 
       // Act & Assert
-      expect(() => user.changeName("")).toThrow("Name must be a non-empty string");
+      expect(() => user.changeName("")).toThrow(
+        "Name must be a non-empty string",
+      );
     });
   });
 });
