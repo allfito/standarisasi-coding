@@ -4,11 +4,11 @@
 
 Modul `src/User.js` diuji lewat 3 test pada `tests/User.test.js`:
 
-| Skenario | Metode | Kasus uji |
-|---|---|---|
-| Tampilan nama | `getDisplayName()` | Mengembalikan `"Nama (email)"` |
-| Ganti nama | `changeName()` | Nama berhasil diperbarui |
-| Validasi input | `changeName("")` | Melempar error untuk input kosong |
+| Skenario       | Metode             | Kasus uji                         |
+| -------------- | ------------------ | --------------------------------- |
+| Tampilan nama  | `getDisplayName()` | Mengembalikan `"Nama (email)"`    |
+| Ganti nama     | `changeName()`     | Nama berhasil diperbarui          |
+| Validasi input | `changeName("")`   | Melempar error untuk input kosong |
 
 ## 2. Mengapa metode itu dipilih?
 

@@ -17,21 +17,21 @@ describe("ShoppingCart", () => {
   test("addItem melempar error jika nama kosong", () => {
     const cart = new ShoppingCart();
     expect(() => cart.addItem("", 5000)).toThrow(
-      "Item name must be a non-empty string"
+      "Item name must be a non-empty string",
     );
   });
 
   test("addItem melempar error jika harga negatif", () => {
     const cart = new ShoppingCart();
     expect(() => cart.addItem("Apel", -100)).toThrow(
-      "Price must be a positive number"
+      "Price must be a positive number",
     );
   });
 
   test("addItem melempar error jika jumlah bukan bilangan bulat positif", () => {
     const cart = new ShoppingCart();
     expect(() => cart.addItem("Apel", 5000, 1.5)).toThrow(
-      "Quantity must be a positive integer"
+      "Quantity must be a positive integer",
     );
   });
 
@@ -90,7 +90,7 @@ describe("ShoppingCart", () => {
   test("applyDiscount melempar error jika persen di luar 0-100", () => {
     const cart = new ShoppingCart();
     expect(() => cart.applyDiscount(150)).toThrow(
-      "Discount must be between 0 and 100"
+      "Discount must be between 0 and 100",
     );
   });
 
